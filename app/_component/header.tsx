@@ -63,7 +63,7 @@ export default function Header() {
         {/* Download CV Button */}
         <div className="hidden md:block">
           <a 
-            href="/AhsanCV.pdf" 
+            href="/Ahsan_Ali_CV.pdf" 
             download="Ahsan_Ali_CV.pdf"
             className={`relative inline-flex items-center px-8 py-2.5 overflow-hidden font-bold ${isScrolled ? "text-white" : "text-slate-900"} transition hover:text-white hover:outline-none duration-300 ease-out border-2 rounded-full group`}
           > 
@@ -118,7 +118,7 @@ export default function Header() {
             </Link>
           ))}
           <div className="pt-4 border-t hover:scale-102  border-slate-100 dark:border-slate-800 transition-all ease-in">
-            <a href="/AhsanCV.pdf"  download="Ahsan_Ali_CV.pdf" className="flex items-center justify-center w-full py-4 bg-blue-600 hover:bg-blue-700  text-white rounded-xl font-bold shadow-lg shadow-blue-600/20">
+            <a href="/Ahsan_Ali_CV.pdf"  download="Ahsan_Ali_CV.pdf" className="flex items-center justify-center w-full py-4 bg-blue-600 hover:bg-blue-700  text-white rounded-xl font-bold shadow-lg shadow-blue-600/20">
               Download CV
             </a>
           </div>
